@@ -13,6 +13,7 @@
 ## Sequential Transmissions
 
 ## Extra Items
+- Open differential
 - Gear Types
   - Helical gears
   - Straight cut gears
